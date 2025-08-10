@@ -1,0 +1,20 @@
+id: dify_chat_workflow
+name: Dify Chat Workflow
+description: AI chat workflow powered by Dify
+category: dify
+fields:
+  - key: message
+    type: text
+    default: "Hello, how can I help you?"
+  - key: conversation_id
+    type: text
+    default: ""
+  - key: user_id
+    type: text
+    default: "user_001"
+  - key: temperature
+    type: number
+    default: 0.7
+  - key: max_tokens
+    type: number
+    default: 1000

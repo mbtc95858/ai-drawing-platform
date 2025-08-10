@@ -1,0 +1,154 @@
+[
+  {
+    "id": "2ba91e50-18cf-4a5f-85f5-b7f85e642afa",
+    "name": "消除水印",
+    "description": "",
+    "fields": [
+      {
+        "name": "1",
+        "type": "file",
+        "label": "点击选择上传图片",
+        "required": true,
+        "default_value": "4",
+        "options": null,
+        "description": "图片上传",
+        "node_id": "102",
+        "field_name": "image"
+      }
+    ],
+    "workflow_id": "1951379162252693506",
+    "api_key": "0e2d182e525b45459b44f54646474f99",
+    "base_url": "https://www.runninghub.cn",
+    "output_node_id": "90",
+    "output_field_name": "images",
+    "created_at": "2025-08-07 23:13:15.248643",
+    "updated_at": "2025-08-08 17:19:58.382285"
+  },
+  {
+    "id": "3f448c79-b37d-4487-91e9-0494fc33d648",
+    "name": "视频生成-动作控制",
+    "description": "",
+    "fields": [
+      {
+        "name": "reference image",
+        "type": "file",
+        "label": "参考图像",
+        "required": true,
+        "default_value": "",
+        "options": null,
+        "description": "上传图像",
+        "node_id": "333",
+        "field_name": "image"
+      },
+      {
+        "name": "reference video",
+        "type": "file",
+        "label": "参考视频",
+        "required": true,
+        "default_value": "",
+        "options": null,
+        "description": "上传视频",
+        "node_id": "350",
+        "field_name": "image"
+      },
+      {
+        "name": "length",
+        "type": "number",
+        "label": "时长",
+        "required": true,
+        "default_value": "1",
+        "options": null,
+        "description": "",
+        "node_id": "355",
+        "field_name": "value"
+      },
+      {
+        "name": "jump",
+        "type": "number",
+        "label": "跳过时长",
+        "required": true,
+        "default_value": "0",
+        "options": null,
+        "description": "",
+        "node_id": "361",
+        "field_name": "value"
+      },
+      {
+        "name": "width",
+        "type": "number",
+        "label": "宽度",
+        "required": true,
+        "default_value": "720",
+        "options": null,
+        "description": "",
+        "node_id": "368",
+        "field_name": "value"
+      },
+      {
+        "name": "height",
+        "type": "number",
+        "label": "高度",
+        "required": true,
+        "default_value": "1280",
+        "options": null,
+        "description": "",
+        "node_id": "369",
+        "field_name": "value"
+      }
+    ],
+    "workflow_id": "1951354141413158914",
+    "api_key": "0e2d182e525b45459b44f54646474f99",
+    "base_url": "https://www.runninghub.cn",
+    "output_node_id": "331",
+    "output_field_name": "save_output",
+    "created_at": "2025-08-08 11:49:44.799937",
+    "updated_at": "2025-08-08 17:20:39.121731"
+  },
+  {
+    "id": "a8dfd238-c17b-42b1-bf33-5d7d03e91ff2",
+    "name": "换装",
+    "description": "",
+    "fields": [
+      {
+        "name": "reference image",
+        "type": "file",
+        "label": "服装图案",
+        "required": true,
+        "default_value": "",
+        "options": null,
+        "description": "上传图像",
+        "node_id": "11",
+        "field_name": "image"
+      },
+      {
+        "name": "model image",
+        "type": "file",
+        "label": "模特",
+        "required": true,
+        "default_value": "",
+        "options": null,
+        "description": "上传图像",
+        "node_id": "18",
+        "field_name": "image"
+      },
+      {
+        "name": "mask",
+        "type": "file",
+        "label": "遮罩",
+        "required": true,
+        "default_value": null,
+        "options": null,
+        "description": "上传模特图像并手动绘制遮罩",
+        "node_id": "34",
+        "field_name": "image"
+      }
+    ],
+    "workflow_id": "1951341747018346497",
+    "api_key": "0e2d182e525b45459b44f54646474f99",
+    "base_url": "https://www.runninghub.cn",
+    "output_node_id": "28",
+    "output_field_name": "save_output",
+    "created_at": "2025-08-08 17:12:50.043317",
+    "updated_at": "2025-08-08 18:56:39.188188"
+  }
+]

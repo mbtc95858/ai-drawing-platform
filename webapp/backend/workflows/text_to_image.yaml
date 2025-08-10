@@ -1,0 +1,26 @@
+id: text_to_image
+name: Text to Image
+description: Generate image from text prompt
+category: comfyui
+fields:
+  - key: prompt
+    type: text
+    default: "a beautiful landscape"
+  - key: negative_prompt
+    type: text
+    default: "blurry, low quality"
+  - key: width
+    type: number
+    default: 512
+  - key: height
+    type: number
+    default: 512
+  - key: steps
+    type: number
+    default: 20
+  - key: cfg_scale
+    type: number
+    default: 7.5
+  - key: seed
+    type: number
+    default: -1

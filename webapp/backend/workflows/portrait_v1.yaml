@@ -1,0 +1,17 @@
+id: portrait_v1
+name: Portrait (Simple)
+description: 512×768 realistic portrait
+category: comfyui
+fields:
+  - key: prompt
+    type: text
+    default: ""
+  - key: seed
+    type: number
+    default: -1
+  - key: reference
+    type: file
+    accept: [".png", ".jpg"]
+  - key: mask
+    type: mask
+    depends_on: reference
